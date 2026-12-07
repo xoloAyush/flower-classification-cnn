@@ -1,0 +1,43 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded datasets (the notebook downloads flower_photos at runtime)
+flower_photos/
+dataset/
+datasets/
+
+# Model files and training checkpoints
+*.keras
+*.h5
+*.hdf5
+*.weights.h5
+*.ckpt
+checkpoints/
+SavedModel/
+saved_model/
+
+# Logs and experiment tracking
+logs/
+mlruns/
+tensorboard/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
